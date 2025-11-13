@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Simples e Científica</title>
+  <link rel="stylesheet" href="calculadora.css">
+</head>
+<body>
+
+  <h1>Calculadora</h1>
+
+  <div class="calculadora">
+    <div class="display">
+      <input type="text" id="display" readonly>
+    </div>
+
+    <div class="modo">
+      <button id="padraoBtn" class="ativo">Padrão</button>
+      <button id="cientificaBtn">Científica</button>
+    </div>
+
+
+    <div id="padrao" class="teclado">
+      <button class="btn" onclick="limpar()">C</button>
+      <button class="btn" onclick="apagar()">⌫</button>
+      <button class="btn" onclick="adicionar('/')">÷</button>
+      <button class="btn" onclick="adicionar('*')">×</button>
+
+      <button class="btn" onclick="adicionar('7')">7</button>
+      <button class="btn" onclick="adicionar('8')">8</button>
+      <button class="btn" onclick="adicionar('9')">9</button>
+      <button class="btn" onclick="adicionar('-')">−</button>
+
+      <button class="btn" onclick="adicionar('4')">4</button>
+      <button class="btn" onclick="adicionar('5')">5</button>
+      <button class="btn" onclick="adicionar('6')">6</button>
+      <button class="btn" onclick="adicionar('+')">+</button>
+
+      <button class="btn" onclick="adicionar('1')">1</button>
+      <button class="btn" onclick="adicionar('2')">2</button>
+      <button class="btn" onclick="adicionar('3')">3</button>
+      <button class="btn igual" onclick="calcular()">=</button>
+
+      <button class="btn zero" onclick="adicionar('0')">0</button>
+      <button class="btn" onclick="adicionar('.')">.</button>
+    </div>
+
+    <div id="cientifica" class="teclado oculto">
+      <button class="btn" onclick="funcao('sin')">sin</button>
+      <button class="btn" onclick="funcao('cos')">cos</button>
+      <button class="btn" onclick="funcao('tan')">tan</button>
+      <button class="btn" onclick="funcao('sqrt')">√</button>
+
+      <button class="btn" onclick="funcao('pow')">x²</button>
+      <button class="btn" onclick="funcao('log')">log</button>
+      <button class="btn" onclick="funcao('pi')">π</button>
+      <button class="btn" onclick="funcao('exp')">e</button>
+
+      <button class="btn" onclick="limpar()">C</button>
+      <button class="btn" onclick="apagar()">⌫</button>
+      <button class="btn" onclick="adicionar('(')">(</button>
+      <button class="btn" onclick="adicionar(')')">)</button>
+
+      <button class="btn" onclick="adicionar('/')">÷</button>
+      <button class="btn" onclick="adicionar('*')">×</button>
+      <button class="btn" onclick="adicionar('-')">−</button>
+      <button class="btn" onclick="adicionar('+')">+</button>
+
+      <button class="btn" onclick="adicionar('7')">7</button>
+      <button class="btn" onclick="adicionar('8')">8</button>
+      <button class="btn" onclick="adicionar('9')">9</button>
+
+      <button class="btn" onclick="adicionar('4')">4</button>
+      <button class="btn" onclick="adicionar('5')">5</button>
+      <button class="btn" onclick="adicionar('6')">6</button>
+
+      <button class="btn" onclick="adicionar('1')">1</button>
+      <button class="btn" onclick="adicionar('2')">2</button>
+      <button class="btn" onclick="adicionar('3')">3</button>
+
+      <button class="btn zero" onclick="adicionar('0')">0</button>
+      <button class="btn" onclick="adicionar('.')">.</button>
+      <button class="btn igual" onclick="calcular()">=</button>
+    </div>
+  </div>
+
+  <script src="calculadora.js"></script>
+</body>
+</html>
